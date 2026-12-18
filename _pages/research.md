@@ -7,166 +7,13 @@ author_profile: false
 
 {% include base_path %}
 
-<style>
-  /* Styles are confined to the research page; the rest of the site keeps its theme. */
-  #main > .archive {
-    float: none;
-    width: 100%;
-    max-width: 940px;
-    margin: 0 auto;
-    padding-right: 0;
-  }
-  #main > .archive > .page__title {
-    margin: 0 0 1.5rem;
-    color: #233943;
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: clamp(2.1rem, 4vw, 2.8rem);
-    font-weight: 600;
-    letter-spacing: -0.04em;
-    line-height: 1.15;
-  }
-  .research-index {
-    --research-ink: #233943;
-    --research-accent: #246678;
-    --research-muted: #56656c;
-    --research-border: #dbe4e7;
-    color: var(--research-ink);
-    padding-bottom: 1.5rem;
-  }
-  .research-index .research-section + .research-section { margin-top: 2.1rem; }
-  .research-index .research-section-title {
-    margin: 0 0 0.9rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid var(--research-border);
-    color: var(--research-ink);
-    font-size: 1.25rem;
-    line-height: 1.35;
-    font-weight: 700;
-  }
-  .research-index .paper-card {
-    margin: 0 0 0.7rem;
-    padding: 1.05rem 1.15rem 0.95rem;
-    border: 1px solid var(--research-border);
-    border-radius: 9px;
-    background: #fff;
-  }
-  .research-index .paper-card.featured-paper {
-    border-left: 4px solid var(--research-accent);
-    background: #f6fafb;
-  }
-  .research-index .paper-kicker {
-    margin: 0 0 0.35rem;
-    color: var(--research-accent);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-    line-height: 1.45;
-  }
-  .research-index .paper-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 0.85rem;
-  }
-  .research-index .paper-title {
-    margin: 0;
-    color: var(--research-ink);
-    font-size: 1.08rem;
-    font-weight: 700;
-    line-height: 1.38;
-    overflow-wrap: break-word;
-  }
-  .research-index .paper-meta {
-    margin: 0.35rem 0 0;
-    color: var(--research-muted);
-    font-size: 0.87rem;
-    line-height: 1.5;
-  }
-  .research-index .paper-meta a {
-    color: var(--research-accent);
-    text-decoration: none;
-    text-underline-offset: 0.13em;
-  }
-  .research-index .paper-meta a:hover { text-decoration: underline; }
-  .research-index .paper-pdf {
-    flex-shrink: 0;
-    display: inline-block;
-    padding: 0.3rem 0.65rem;
-    border: 1px solid #9bb7bf;
-    border-radius: 5px;
-    color: var(--research-accent);
-    background: #fff;
-    font-size: 0.79rem;
-    font-weight: 650;
-    line-height: 1.45;
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .research-index .paper-pdf:hover { background: #eaf2f4; border-color: var(--research-accent); }
-  .research-index .paper-abstract { margin: 0.65rem 0 0; }
-  .research-index .paper-abstract summary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    min-height: 30px;
-    padding: 0.15rem 0.4rem 0.15rem 0;
-    color: var(--research-accent);
-    font-size: 0.86rem;
-    font-weight: 650;
-    line-height: 1.4;
-    cursor: pointer;
-    list-style: none;
-  }
-  .research-index .paper-abstract summary::-webkit-details-marker { display: none; }
-  .research-index .paper-abstract summary::before {
-    content: '+';
-    display: inline-grid;
-    place-items: center;
-    width: 1.13rem;
-    height: 1.13rem;
-    border: 1px solid #adc6cd;
-    border-radius: 50%;
-    font-size: 1rem;
-    font-weight: 500;
-    line-height: 1;
-  }
-  .research-index .paper-abstract[open] summary::before { content: '−'; }
-  .research-index .paper-abstract summary:hover { text-decoration: underline; text-underline-offset: 0.16em; }
-  .research-index .paper-abstract summary:focus-visible,
-  .research-index a:focus-visible { outline: 2px solid var(--research-accent); outline-offset: 3px; }
-  .research-index .abstract-copy {
-    margin: 0.55rem 0 0;
-    padding: 0.85rem 1rem;
-    border-left: 3px solid #7ca6b0;
-    border-radius: 0 5px 5px 0;
-    background: #f1f6f7;
-    color: #37464d;
-    font-size: 0.9rem;
-    line-height: 1.7;
-  }
-  .research-index .paper-card.compact { padding-top: 0.9rem; padding-bottom: 0.9rem; }
-  @media (max-width: 540px) {
-    #main > .archive { max-width: 100%; }
-    .research-index .paper-card { padding: 0.9rem; }
-    .research-index .paper-heading { flex-wrap: wrap; gap: 0.55rem; }
-    .research-index .paper-title { flex-basis: 100%; }
-    .research-index .abstract-copy { padding: 0.7rem 0.75rem; }
-  }
-  @media print {
-    .research-index .paper-card { break-inside: avoid; border: 0; }
-    .research-index .paper-abstract summary, .research-index .paper-pdf { color: #000; }
-  }
-</style>
-
 <div class="research-index">
   <section class="research-section" aria-labelledby="working-papers">
     <h2 class="research-section-title" id="working-papers">Working Papers</h2>
-    <article class="paper-card featured-paper" id="air-pollution-and-economic-activity">
-      <p class="paper-kicker">Job Market Paper</p>
+    <article class="paper-card" id="air-pollution-and-economic-activity">
       <div class="paper-heading">
         <h3 class="paper-title">Air Pollution and Economic Activity: Evidence from Foot Traffic Patterns</h3>
-        <a class="paper-pdf" href="{% link /files/JMP_Pollution_Activity.pdf %}" aria-label="Read Air Pollution and Economic Activity (PDF)">Paper (PDF)</a>
+        <a class="paper-pdf" href="{% link /files/JMP_Pollution_Activity.pdf %}" aria-label="Read Air Pollution and Economic Activity draft">Draft</a>
       </div>
       <details class="paper-abstract">
         <summary>Abstract</summary>
@@ -176,7 +23,7 @@ author_profile: false
     <article class="paper-card" id="go-with-the-wind">
       <div class="paper-heading">
         <h3 class="paper-title">Go with the Wind: Polluters’ Strategic Response to Wind Directions</h3>
-        <a class="paper-pdf" href="{% link /files/Disguised_Pollution.pdf %}" aria-label="Read Go with the Wind (PDF)">Paper (PDF)</a>
+        <a class="paper-pdf" href="{% link /files/Disguised_Pollution.pdf %}" aria-label="Read Go with the Wind draft">Draft</a>
       </div>
       <details class="paper-abstract">
         <summary>Abstract</summary>
