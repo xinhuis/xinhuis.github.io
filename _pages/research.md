@@ -64,3 +64,12 @@ author_profile: false
     </article>
   </section>
 </div>
+
+<section class="home-materials" aria-labelledby="research-materials">
+  <h2 class="site-section-title" id="research-materials">Research Materials</h2>
+  <div class="site-card-grid">
+    <a class="site-card" href="{% link files/Sun_ResearchStatement.pdf %}">
+      <h3 class="site-card-title">Research Statement</h3>
+    </a>
+  </div>
+</section>
