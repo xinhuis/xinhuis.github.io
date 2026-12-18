@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: false
 redirect_from:
@@ -9,6 +9,13 @@ redirect_from:
 
 {% include base_path %}
 
-## [PDF Version]({% link files/XinhuiSun_CV.pdf %})
-
-*<small>[中文简历 (Chinese Version)]({% link files/孙欣慧_简历.pdf %})</small>*
+<div class="site-card-grid" aria-label="Curriculum vitae versions">
+  <a class="site-card" href="{% link files/XinhuiSun_CV.pdf %}">
+    <h2 class="site-card-title">English Version</h2>
+    <p class="site-card-meta">View curriculum vitae</p>
+  </a>
+  <a class="site-card" href="{% link files/孙欣慧_简历.pdf %}">
+    <h2 class="site-card-title" lang="zh">中文简历</h2>
+    <p class="site-card-meta">Chinese Version</p>
+  </a>
+</div>
